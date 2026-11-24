@@ -31,6 +31,17 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_8f96c5cf-20d3-4cde-ab93-0391777a47cc.jpg?v=1795534313&width=1000",
+          "video": "",
+          "products": [],
+          "productLength": 3,
+          "showSubcategory": false,
+          "bannerWithProduct": false,
+          "defaultShowProduct": false
+        },
+        {
+          "key": "vdyTKUOnFL",
+          "type": "image",
           "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_7-1.jpg?v=1795005396&width=700",
           "video": "",
           "category": "gid://shopify/Collection/493352386777",
@@ -298,7 +309,7 @@
         {
           "key": "",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/MOBILE_3_6bef4a6d-35c2-46c9-b525-e93f2b5e556b.png?v=1793803213&width=800",
+          "image": "https://carina.eg/cdn/shop/files/MOBILE_1_b8bc08bc-f4b5-406e-bee2-0bb9dc834efe.png?v=1793803262&width=1000",
           "video": "",
           "products": [],
           "productLength": 3,
@@ -309,7 +320,7 @@
         {
           "key": "",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/MOBILE_2_1012a186-9d72-4473-80e6-270739edfdd7.png?v=1793803236&width=800",
+          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_2_9ccd4a80-cea2-45c7-a9c5-c35dfcceb056.png?v=1795534218&width=1000",
           "video": "",
           "products": [],
           "productLength": 3,
@@ -318,10 +329,9 @@
           "defaultShowProduct": false
         },
         {
-          "key": "hzIIUeKYxX",
-          "name": "",
+          "key": "",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/MOBILE_1_b8bc08bc-f4b5-406e-bee2-0bb9dc834efe.png?v=1793803262&width=800",
+          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_Instagram_Post_3.png?v=1795534057&width=1000",
           "video": "",
           "products": [],
           "productLength": 3,

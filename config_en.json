@@ -31,7 +31,7 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_8f96c5cf-20d3-4cde-ab93-0391777a47cc.jpg?v=1795534313&width=1000",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_2_copy_2.jpg?v=1795702654&width=1000",
           "video": "",
           "products": [],
           "productLength": 3,
@@ -42,9 +42,8 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_7-1.jpg?v=1795005396&width=700",
+          "image": "https://carina.eg/cdn/shop/files/SLEEPWEAR_MOBILE_25-11-2026_3.jpg?v=1795618138&width=1000",
           "video": "",
-          "category": "gid://shopify/Collection/493352386777",
           "products": [],
           "productLength": 3,
           "showSubcategory": false,
@@ -54,21 +53,9 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Offer_banner_18-11-2026_1.png?v=1795008161&width=700",
+          "image": "https://carina.eg/cdn/shop/files/bra_mobile_25-11-2026.png?v=1795618155&width=1000",
           "video": "",
           "category": "gid://shopify/Collection/493352485081",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        },
-        {
-          "key": "",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Offer2_banner_18-11-2026_3.png?v=1795008174&width=700",
-          "video": "",
-          "category": "gid://shopify/Collection/493350191321",
           "products": [],
           "productLength": 3,
           "showSubcategory": false,
@@ -239,8 +226,8 @@
         {
           "originalColor": false,
           "backgroundColor": null,
-          "title": "New Arrivals",
-          "name": "New Arrivals",
+          "title": "WINTER SALE",
+          "name": "WINTER SALE",
           "keepDefaultTitle": false,
           "colors": null,
           "image": "https://carina.eg/cdn/shop/files/Untitled-1_new_copy.jpg?v=1793701569&width=1200",
@@ -298,6 +285,17 @@
         {
           "key": "",
           "type": "image",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_8f96c5cf-20d3-4cde-ab93-0391777a47cc.jpg?v=1795534313&width=3000",
+          "video": "",
+          "products": [],
+          "productLength": 3,
+          "showSubcategory": false,
+          "bannerWithProduct": false,
+          "defaultShowProduct": false
+        },
+        {
+          "key": "",
+          "type": "image",
           "image": "https://carina.eg/cdn/shop/files/SOUHOOLA_app_16-11-2026.jpg?v=1794911829&width=1000",
           "video": "",
           "products": [],
@@ -320,18 +318,7 @@
         {
           "key": "",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_2_9ccd4a80-cea2-45c7-a9c5-c35dfcceb056.png?v=1795534218&width=1000",
-          "video": "",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        },
-        {
-          "key": "",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_Instagram_Post_3.png?v=1795534057&width=1000",
+          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_Instagram_Post_3.png?v=1795534057&width=600",
           "video": "",
           "products": [],
           "productLength": 3,
@@ -342,7 +329,7 @@
         {
           "key": "rUaTgjLCzy",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Free_shipping__banner_6-10-2026_1.jpg?v=1791285510&width=800",
+          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_2_9ccd4a80-cea2-45c7-a9c5-c35dfcceb056.png?v=1795534218&width=1000",
           "video": "",
           "products": [],
           "productLength": 3,
@@ -489,7 +476,7 @@
           "name": "PANTIES",
           "keepDefaultTitle": false,
           "colors": null,
-          "image": "https://carina.eg/cdn/shop/files/Image_eoqxbieoqxbieoqx.jpg?v=1790676812&width=800",
+          "image": "https://carina.eg/cdn/shop/files/SELECTED_DSC01227.jpg?v=1795529967&width=800",
           "tag": null,
           "category": "gid://shopify/Collection/404704100592",
           "showDescription": false,
@@ -1964,6 +1951,12 @@
         "pageTitle": "The BIGGEST DISCOUNTS in Egypt",
         "pageSubtitle": "Must Have Pieces at a Great Value!",
         "cards": [
+          {
+            "title": "Don't Miss Out !",
+            "subtitle": "50% OFF NEW F/W COLLECTION",
+            "image": "https://carina.eg/cdn/shop/files/f_w_collection_800x.jpg?v=1795693850",
+            "collection": "gid://shopify/Collection/412250833136"
+          },
           {
             "title": "ONLINE EXCLUSIVE !",
             "subtitle": "UP TO 70% OFF UNDERWEAR",

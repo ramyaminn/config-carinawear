@@ -31,8 +31,9 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Artboard_2_copy_2.jpg?v=1795702654&width=1000",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_f80c68bc-dfec-455f-ac93-8f0402a82734.jpg?v=1796138963&width=1000",
           "video": "",
+          "category": "gid://shopify/Collection/412250833136",
           "products": [],
           "productLength": 3,
           "showSubcategory": false,
@@ -42,8 +43,9 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/SLEEPWEAR_MOBILE_25-11-2026_3.jpg?v=1795618138&width=1000",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_2_e0658b88-03db-4eb4-abc0-f3e5d679690e.jpg?v=1796138986&width=1000",
           "video": "",
+          "category": "gid://shopify/Collection/404704035056",
           "products": [],
           "productLength": 3,
           "showSubcategory": false,
@@ -53,9 +55,32 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/bra_mobile_25-11-2026.png?v=1795618155&width=1000",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_3-1.jpg?v=1796138922&width=1000",
           "video": "",
-          "category": "gid://shopify/Collection/493352485081",
+          "category": "gid://shopify/Collection/404701446384",
+          "products": [],
+          "productLength": 3,
+          "showSubcategory": false,
+          "bannerWithProduct": false,
+          "defaultShowProduct": false
+        },
+        {
+          "key": "vdyTKUOnFL",
+          "type": "image",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_4-1_1462734b-9058-489e-803f-e1552270678c.jpg?v=1796139024&width=1000",
+          "video": "",
+          "category": "gid://shopify/Collection/404704100592",
+          "products": [],
+          "productLength": 3,
+          "showSubcategory": false,
+          "bannerWithProduct": false,
+          "defaultShowProduct": false
+        },
+        {
+          "key": "vdyTKUOnFL",
+          "type": "image",
+          "image": "https://carina.eg/cdn/shop/files/Free_shipping__banner_6-10-2026_1.jpg?v=1791285510&width=1000",
+          "video": "",
           "products": [],
           "productLength": 3,
           "showSubcategory": false,
@@ -226,8 +251,8 @@
         {
           "originalColor": false,
           "backgroundColor": null,
-          "title": "WINTER SALE",
-          "name": "WINTER SALE",
+          "title": "WINTER COLLECTION",
+          "name": "WINTER COLLECTION",
           "keepDefaultTitle": false,
           "colors": null,
           "image": "https://carina.eg/cdn/shop/files/Untitled-1_new_copy.jpg?v=1793701569&width=1200",
@@ -275,120 +300,6 @@
       "layout": "spacer",
       "useLightColor": false,
       "backgroundColor": null
-    },
-    {
-      "layout": "bannerImage",
-      "design": "swiper",
-      "fit": "cover",
-      "marginLeft": 0,
-      "items": [
-        {
-          "key": "",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_8f96c5cf-20d3-4cde-ab93-0391777a47cc.jpg?v=1795534313&width=3000",
-          "video": "",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        },
-        {
-          "key": "",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/SOUHOOLA_app_16-11-2026.jpg?v=1794911829&width=1000",
-          "video": "",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        },
-        {
-          "key": "",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/MOBILE_1_b8bc08bc-f4b5-406e-bee2-0bb9dc834efe.png?v=1793803262&width=1000",
-          "video": "",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        },
-        {
-          "key": "",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_Instagram_Post_3.png?v=1795534057&width=600",
-          "video": "",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        },
-        {
-          "key": "rUaTgjLCzy",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/6_1000_x_1400_px_2_9ccd4a80-cea2-45c7-a9c5-c35dfcceb056.png?v=1795534218&width=1000",
-          "video": "",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        }
-      ],
-      "marginBottom": 0,
-      "height": 0.6,
-      "marginRight": 0,
-      "marginTop": 0,
-      "radius": 0,
-      "padding": 0,
-      "parallax": false,
-      "parallaxImageRatio": 1.2,
-      "isHorizontal": false,
-      "enableBackground": false,
-      "indicatorAlignment": {
-        "value": "bottomCenter"
-      },
-      "indicatorPadding": {
-        "start": 0,
-        "top": 0,
-        "end": 0,
-        "bottom": 12
-      },
-      "numberAlignment": {
-        "value": "topEnd"
-      },
-      "numberPadding": {
-        "start": 0,
-        "top": 15,
-        "end": 0,
-        "bottom": 0
-      },
-      "isSlider": true,
-      "autoPlay": true,
-      "intervalTime": 3,
-      "showIndicator": true,
-      "showNumber": false,
-      "isBlur": false,
-      "showBackground": false,
-      "upHeight": 0,
-      "videoConfig": {
-        "autoPlay": false,
-        "aspectRatio": 1.7777777777777777,
-        "enableTimeIndicator": true,
-        "tapToPlayPause": true,
-        "holdToPlayPause": false,
-        "isSoundOn": false,
-        "doubleTapToFullScreen": false,
-        "showVolumeButton": true,
-        "showFullScreenButton": true,
-        "enableLoop": false,
-        "showLoading": false,
-        "backgroundColor": null
-      },
-      "pageIndicatorType": "circle"
     },
     {
       "height": 10,
@@ -448,6 +359,87 @@
       "enableAutoSliding": false,
       "orderby": "date",
       "order": "desc"
+    },
+    {
+      "type": "image",
+      "wrap": true,
+      "horizontalItem": false,
+      "columns": 1,
+      "layout": "category",
+      "marginLeft": 0,
+      "marginRight": 5,
+      "marginTop": 0,
+      "marginBottom": 0,
+      "separateWidth": 0,
+      "shadow": null,
+      "gradientStyle": true,
+      "items": [
+        {
+          "originalColor": false,
+          "backgroundColor": null,
+          "title": "Denim",
+          "name": "Denim",
+          "keepDefaultTitle": false,
+          "colors": null,
+          "image": "https://carina.eg/cdn/shop/files/Untitled-3-1-12_copy.jpg?v=1796126250&width=600",
+          "tag": null,
+          "category": "gid://shopify/Collection/417207812336",
+          "showDescription": false,
+          "productType": false,
+          "orderby": null,
+          "order": null,
+          "onSale": false,
+          "featured": false,
+          "showText": true,
+          "description": "",
+          "productListAnimationConfig": null
+        },
+        {
+          "originalColor": false,
+          "backgroundColor": null,
+          "title": "New Sleepwear",
+          "name": "New Sleepwear",
+          "keepDefaultTitle": false,
+          "colors": null,
+          "image": "https://carina.eg/cdn/shop/files/Image_xllen8xllen8xlle.jpg?v=1796126232&width=600",
+          "tag": null,
+          "category": "gid://shopify/Collection/446234689776",
+          "showDescription": false,
+          "productType": false,
+          "orderby": null,
+          "order": null,
+          "onSale": false,
+          "featured": false,
+          "showText": true,
+          "description": "",
+          "productListAnimationConfig": null
+        }
+      ],
+      "enableBackground": false,
+      "paddingX": 0,
+      "paddingY": 0,
+      "marginX": 0,
+      "marginY": 0,
+      "itemSize": {
+        "width": 350,
+        "height": 350
+      },
+      "imageBoxFit": "cover",
+      "textAlignment": "topLeft",
+      "radius": 8,
+      "spacing": 0,
+      "imageBorderStyle": "solid",
+      "imageSpacing": 0,
+      "size": 1,
+      "enableBorder": false,
+      "hideTitle": false,
+      "originalColor": false,
+      "noBackground": false,
+      "labelFontSize": 24,
+      "animationConfig": null,
+      "allowFilterMultipleCategory": false,
+      "productCategoryMenuStyle": "menu",
+      "categoryMenuShowDepth": false
     },
     {
       "height": 20,
@@ -681,6 +673,67 @@
       "layout": "spacer",
       "useLightColor": false,
       "backgroundColor": null
+    },
+    {
+      "type": "image",
+      "wrap": true,
+      "horizontalItem": false,
+      "columns": 1,
+      "layout": "category",
+      "marginLeft": 0,
+      "marginRight": 5,
+      "marginTop": 0,
+      "marginBottom": 0,
+      "separateWidth": 0,
+      "shadow": null,
+      "gradientStyle": true,
+      "items": [
+        {
+          "originalColor": false,
+          "backgroundColor": null,
+          "title": "Ponchos",
+          "name": "Ponchos",
+          "keepDefaultTitle": false,
+          "colors": null,
+          "image": "https://carina.eg/cdn/shop/files/SELECTED_DSC01857_df642c44-6d74-4510-9ebe-c3e68b94af5b.jpg?v=1791109859&width=600",
+          "tag": null,
+          "category": "gid://shopify/Collection/417207812336",
+          "showDescription": false,
+          "productType": false,
+          "orderby": null,
+          "order": null,
+          "onSale": false,
+          "featured": false,
+          "showText": true,
+          "description": "",
+          "productListAnimationConfig": null
+        }
+      ],
+      "enableBackground": false,
+      "paddingX": 0,
+      "paddingY": 0,
+      "marginX": 0,
+      "marginY": 0,
+      "itemSize": {
+        "width": 350,
+        "height": 350
+      },
+      "imageBoxFit": "cover",
+      "textAlignment": "topLeft",
+      "radius": 8,
+      "spacing": 0,
+      "imageBorderStyle": "solid",
+      "imageSpacing": 0,
+      "size": 1,
+      "enableBorder": false,
+      "hideTitle": false,
+      "originalColor": false,
+      "noBackground": false,
+      "labelFontSize": 24,
+      "animationConfig": null,
+      "allowFilterMultipleCategory": false,
+      "productCategoryMenuStyle": "menu",
+      "categoryMenuShowDepth": false
     }
   ],
   "Setting": {
@@ -1545,8 +1598,14 @@
   "Dashboard": {
     "Menus": [
       {
+        "id": "1783434842694",
+        "title": "Secret Santa Gifts 🎄",
+        "category": "gid://shopify/Collection/424315486448",
+        "children": []
+      },
+      {
         "id": "1787133874213",
-        "title": "F/W Collection",
+        "title": "NEW",
         "category": "gid://shopify/Collection/412250833136",
         "image": "https://cdn.shopify.com/s/files/1/0616/1298/2512/files/FW_COLLECTION.png?v=1790760888",
         "children": [
@@ -1615,12 +1674,6 @@
             "category": "gid://shopify/Collection/417094992112",
             "children": [
               {
-                "id": "1783435879605",
-                "title": "Seamless",
-                "category": "gid://shopify/Collection/458317463792",
-                "children": []
-              },
-              {
                 "id": "1783435872189",
                 "title": "Long Sleeve",
                 "category": "gid://shopify/Collection/446236131568",
@@ -1636,6 +1689,12 @@
                 "id": "1783435848608",
                 "title": "Tank Top",
                 "category": "gid://shopify/Collection/446236229872",
+                "children": []
+              },
+              {
+                "id": "1783435879605",
+                "title": "Seamless",
+                "category": "gid://shopify/Collection/458317463792",
                 "children": []
               }
             ]
@@ -1818,20 +1877,8 @@
                 "title": "Thong",
                 "category": "gid://shopify/Collection/480487473392",
                 "children": []
-              },
-              {
-                "id": "1783464395526",
-                "title": "SET",
-                "category": "gid://shopify/Collection/480487506160",
-                "children": []
               }
             ]
-          },
-          {
-            "id": "1783464471192",
-            "title": "Multipacks",
-            "category": "gid://shopify/Collection/412524118256",
-            "children": []
           },
           {
             "id": "1783464578672",

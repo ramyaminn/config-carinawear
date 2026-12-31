@@ -31,7 +31,19 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/DSFSDDSFSDF.jpg?v=1797769362&width=1000",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_2_c56eaadc-6d0b-4df7-96c7-2afe0d090d81.png?v=1798712642&width=800",
+          "video": "",
+          "category": "gid://shopify/Collection/498650546393",
+          "products": [],
+          "productLength": 3,
+          "showSubcategory": false,
+          "bannerWithProduct": false,
+          "defaultShowProduct": false
+        },
+        {
+          "key": "vdyTKUOnFL",
+          "type": "image",
+          "image": "https://carina.eg/cdn/shop/files/mobile_size_with_text-02_1.png?v=1798710452&width=800",
           "video": "",
           "category": "gid://shopify/Collection/424315486448",
           "products": [],
@@ -43,7 +55,19 @@
         {
           "key": "vdyTKUOnFL",
           "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_9.png?v=1798470927&width=1000",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_8.png?v=1798470951&width=800",
+          "video": "",
+          "category": "gid://shopify/Collection/404704100592",
+          "products": [],
+          "productLength": 3,
+          "showSubcategory": false,
+          "bannerWithProduct": false,
+          "defaultShowProduct": false
+        },
+        {
+          "key": "vdyTKUOnFL",
+          "type": "image",
+          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_9.png?v=1798470927&width=800",
           "video": "",
           "category": "gid://shopify/Collection/404704035056",
           "products": [],
@@ -58,18 +82,6 @@
           "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_7.png?v=1798470984&width=800",
           "video": "",
           "category": "gid://shopify/Collection/404701446384",
-          "products": [],
-          "productLength": 3,
-          "showSubcategory": false,
-          "bannerWithProduct": false,
-          "defaultShowProduct": false
-        },
-        {
-          "key": "vdyTKUOnFL",
-          "type": "image",
-          "image": "https://carina.eg/cdn/shop/files/Artboard_1_copy_8.png?v=1798470951&width=800",
-          "video": "",
-          "category": "gid://shopify/Collection/404704100592",
           "products": [],
           "productLength": 3,
           "showSubcategory": false,
@@ -1998,6 +2010,12 @@
         "pageTitle": "أكبر الخصومات في مصر",
         "pageSubtitle": "أفضل القطع بأفضل الأسعار",
         "cards": [
+          {
+            "title": "متفوتيش الفرصة !",
+            "subtitle": "20% على كولكشن الشتاء الجديد",
+            "image": "https://carina.eg/cdn/shop/files/f_w_collection_700x.jpg?v=1795693850",
+            "collection": "gid://shopify/Collection/498650546393"
+          },
           {
             "title": "حصرياً أونلاين !",
             "subtitle": "50% على البانتيهات",
